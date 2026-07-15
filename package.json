@@ -1,0 +1,17 @@
+{
+  "name": "vikas-publication",
+  "version": "1.0.0",
+  "description": "Vikas Publication — The Handwriting Project landing page",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "vikas-publication",
+    "handwriting",
+    "landing-page"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}
